@@ -1,0 +1,4 @@
+[core]
+    remote = mlops_dvc_storage
+['remote "mlops_dvc_storage"']
+    url = gdrive://1E0g3aGthostDRlK2mTzsIYsi5tfdJKwF
